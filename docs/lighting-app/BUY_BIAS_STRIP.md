@@ -11,6 +11,7 @@ Status: 2026-10-21. Prices were read from the shops' own pages today (✓) unles
   - Hue Bridge alone, ≈ €32–45 on Amazon (deal pages; not read from Amazon itself);
   - Amazon runs "40 % off the cheaper of 2 different Hue items" until 30 Nov, but the strip is not confirmed in it;
   - for comparison, the set was €162 on Black Friday 2025 (IMTEST).
+  - **Later the same day:** the user found the Amazon 32–34″ set unavailable, and its page now opens on the 3 × 24/27″ size. MediaMarkt says "keine Lieferung". **Buy instead: the strip from proshop.de (8 in stock, 1–3 working days) plus a Hue Bridge on its own.** Fallback: Alza.de (strip €153.90, set €197.90; seen in stock, not rechecked today).
   - **Correction:** ASIN B0BB6NM186 above is the **3 × 24/27″** set, not the 32–34″ one. Don't order from that link.
   - The Bridge Pro (≈ €75–115) isn't needed; the plain Bridge does everything the app uses.
 - **Specs (philips-hue.com ✓):**
