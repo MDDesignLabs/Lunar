@@ -5,6 +5,14 @@ Status: 2026-10-21. Prices were read from the shops' own pages today (✓) unles
 ## Ready-made option, no assembly (2026-10-21; the user prefers this)
 **Philips Hue Play Gradient Lightstrip for PC, 32–34″** + **Hue Bridge**
 - **Price:** strip €109.68 on [Amazon.de](https://www.amazon.de/Philips-Hue-Lightstrip-steuerbar-kompatibel/dp/B0BB6NM186) (ASIN B0BB6NM186) ✓. Bridge from €33.99 (idealo, RESEARCH_10 [H7]). Total ≈ **€145**. Hue's own DE "Starter Set + Bridge" is listed at €109.99 (was €219.99) but marked "nicht mehr verfügbar" ✓.
+- **Black Friday check (2026-11-28):**
+  - starter set with Bridge (929003498602), €173.13 on [Amazon.de](https://www.amazon.de/dp/B0BB25TY7F) (ASIN B0BB25TY7F), list price €219.99;
+  - strip alone (929003498601, EAN 8719514434530), €132.71 + €4.99 shipping at [proshop.de](https://www.proshop.de/Smart-Home/Philips-Hue-Play-Gradient-PC-Lightstrip-32-34/3105840) (in stock), €169.99 at MediaMarkt;
+  - Hue Bridge alone, ≈ €32–45 on Amazon (deal pages; not read from Amazon itself);
+  - Amazon runs "40 % off the cheaper of 2 different Hue items" until 30 Nov, but the strip is not confirmed in it;
+  - for comparison, the set was €162 on Black Friday 2025 (IMTEST).
+  - **Correction:** ASIN B0BB6NM186 above is the **3 × 24/27″** set, not the 32–34″ one. Don't order from that link.
+  - The Bridge Pro (≈ €75–115) isn't needed; the plain Bridge does everything the app uses.
 - **Specs (philips-hue.com ✓):**
   - 116.5 cm, not cuttable, mounts with the included clips and bends round the monitor's corners;
   - 2000–6500 K, **CRI > 80**, 1000 lm at 4000 K, 19 W;
